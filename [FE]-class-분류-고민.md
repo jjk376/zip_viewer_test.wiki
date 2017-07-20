@@ -1,4 +1,4 @@
-![첫화면](https://github.com/sjbaek0312/images.../blob/master/%EC%B2%AB%20%ED%99%94%EB%A9%B4.PNG)
+![첫화면](https://github.com/jjk376/zip_viewer_test/blob/study/%EC%82%BD%EC%A7%88/%EC%B2%AB%20%ED%99%94%EB%A9%B4.PNG)
 # file Drop Handler
  - drop 이벤트가 upload Access 모델과 연결됨.
 
